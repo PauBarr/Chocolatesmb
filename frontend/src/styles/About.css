@@ -1,0 +1,118 @@
+.about-container {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-container h2 {
+  font-size: 2.5em;
+  color: #7a5c3e;
+  margin-bottom: 20px;
+}
+
+.about-intro {
+  font-size: 1.1em;
+  color: #555;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* Imagen a la izquierda, texto a la derecha */
+  gap: 40px;
+  align-items: flex-start; /* Alinear arriba */
+  text-align: left;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    grid-template-columns: 1fr; /* Una columna en pantallas pequeñas */
+    gap: 30px;
+    text-align: center; /* Centrar texto e imagen en móvil */
+  }
+}
+
+.about-image-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centrar la imagen y el caption */
+  gap: 15px;
+}
+
+.profile-photo {
+  width: 250px; /* Tamaño de la foto */
+  height: 250px;
+  border-radius: 50%; /* Foto redonda */
+  object-fit: cover;
+  border: 5px solid #d1b46a; /* Borde dorado */
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.image-caption {
+  font-style: italic;
+  color: #777;
+  font-size: 0.9em;
+}
+
+.about-text-section h3 {
+  color: #d1b46a;
+  font-size: 1.8em;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.about-text-section p {
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.about-values {
+  padding: 50px 0;
+  text-align: center;
+}
+
+.about-values h3 {
+  font-size: 2em;
+  color: #7a5c3e;
+  margin-bottom: 40px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.value-item {
+  background-color: #fdf6ec; /* Un fondo más suave */
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.value-item:hover {
+    transform: translateY(-5px);
+}
+
+.value-item h4 {
+  color: #7a5c3e;
+  font-size: 1.2em;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.value-item p {
+  color: #666;
+  font-size: 0.9em;
+}

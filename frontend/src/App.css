@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff15b; /* ¡Aquí tu nuevo amarillo para el fondo general! */
+  color: #333; /* Color de texto principal */
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Asegura que la aplicación ocupe al menos toda la altura de la ventana */
+}
+
+/* Asegurar el tamaño del logo, por si acaso App.css lo necesita */
+.header-logo {
+  height: 60px !important; /* Altura del logo, ajustada para el nuevo diseño */
+  width: auto !important;
+  max-width: 100% !important;
+  display: block !important;
+}
+
+/* Estilos para el contenido de las páginas */
+main {
+  flex-grow: 1; /* Permite que el contenido ocupe el espacio disponible */
+  padding: 20px; /* Padding general para el contenido de las páginas */
+  max-width: 1200px; /* Ancho máximo para el contenido de las páginas */
+  margin: 0 auto; /* Centrar el contenido */
+}
+
+/* Estilos generales para botones (reusables) */
+.btn {
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+  text-align: center;
+  min-width: 180px;
+}
+
+.btn-primary {
+  background-color: #d1b46a; /* Un tono dorado cálido para los botones */
+  color: white;
+  border: 2px solid #d1b46a;
+}
+
+.btn-primary:hover {
+  background-color: #b39b5b;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+  background-color: #25d366; /* Verde WhatsApp */
+  color: white;
+  border: 2px solid #25d366;
+}
+
+.btn-whatsapp:hover {
+  background-color: #128c7e;
+  transform: translateY(-2px);
+}

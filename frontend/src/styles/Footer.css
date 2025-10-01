@@ -1,0 +1,108 @@
+.main-footer {
+  background-color: #f0ead6; /* Un tono de amarillo/beige más oscuro */
+  color: #555;
+  padding: 40px 20px 20px; /* Padding superior para separar del contenido */
+  margin-top: 50px; /* Margen superior para separar del contenido */
+  font-size: 0.95em;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap; /* Permite que las secciones se envuelvan */
+  justify-content: space-around; /* Espacio entre secciones */
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 30px; /* Espacio mínimo entre columnas */
+  text-align: left;
+}
+
+.footer-section {
+  flex: 1; /* Permite que las secciones se expandan */
+  min-width: 250px; /* Ancho mínimo para cada columna */
+  padding: 0 15px;
+}
+
+.footer-section h3 {
+  color: #7a5c3e; /* Terracota para títulos de sección */
+  font-size: 1.2em;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #d1b46a; /* Línea dorada debajo del título */
+  padding-bottom: 8px;
+  display: inline-block; /* Para que la línea se ajuste al texto */
+}
+
+.footer-section p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  font-size: 1.8em;
+  color: #7a5c3e;
+  margin-right: 15px;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-icons a:hover {
+  color: #d1b46a;
+  transform: scale(1.1);
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #d1b46a;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #e0d9c4; /* Línea delgada antes del copyright */
+  font-size: 0.85em;
+  color: #666;
+}
+
+/* Media queries para responsividad del footer */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-section {
+    min-width: unset;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 30px;
+  }
+  .footer-section:last-child {
+    margin-bottom: 0;
+  }
+  .footer-section h3 {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .social-icons {
+    justify-content: center;
+    display: flex;
+    margin-top: 15px;
+  }
+}

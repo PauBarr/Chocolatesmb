@@ -1,0 +1,322 @@
+/* Estilos generales del encabezado */
+.main-header {
+  background-color: #fff; /* Blanco */
+  padding: 10px 30px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky; /* Fija el header arriba al hacer scroll */
+  top: 0;
+  z-index: 1000; /* Asegura que esté por encima de otros elementos */
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1300px; /* Ancho máximo del contenido del nav */
+  margin: 0 auto; /* Centrar el nav */
+}
+
+/* Estilos del Logo */
+.header-logo-link {
+    display: flex;
+    align-items: center;
+    margin-right: 30px;
+}
+
+.header-logo {
+  height: 60px !important;
+  width: auto !important;
+  max-width: 100% !important;
+  display: block !important;
+}
+
+/* Estilos de los enlaces de navegación principales */
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-grow: 1;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.nav-links li {
+  margin-left: 35px;
+  position: relative;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #7a5c3e; /* Marrón cálido */
+  font-weight: bold;
+  font-size: 1.15em;
+  transition: color 0.3s ease, transform 0.3s ease;
+  padding: 5px 0;
+  display: block;
+  text-transform: uppercase; /* ¡Aquí está el cambio para mayúsculas! */
+}
+
+.nav-links li a:hover {
+  color: #d1b46a; /* Tono dorado */
+  transform: translateY(-2px);
+}
+
+/* Flecha del desplegable */
+.arrow-down {
+    font-size: 0.7em;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+/* Estilos del desplegable (dropdown) */
+.dropdown .dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9; /* Fondo del desplegable */
+  min-width: 180px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 100;
+  list-style: none;
+  padding: 10px 0;
+  border-radius: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 100%;
+  margin-top: 5px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.dropdown-content li {
+  margin: 0;
+}
+
+.dropdown-content li a {
+  color: #6a6a6a;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  font-weight: normal;
+  font-size: 1em;
+}
+
+.dropdown-content li a:hover {
+  background-color: #f0ead6;
+  color: #7a5c3e;
+}
+
+/* Mostrar el desplegable al pasar el mouse sobre el elemento padre */
+.dropdown:hover .dropdown-content {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+}
+
+.dropdown:hover .arrow-down {
+    transform: rotate(180deg);
+}
+
+/* Iconos de la derecha (Buscador y WhatsApp) */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  font-size: 1.5em;
+  cursor: pointer;
+  color: #7a5c3e;
+  transition: color 0.3s ease, transform 0.2s ease;
+  margin-left: 15px;
+}
+
+.icon-button:hover {
+  color: #d1b46a;
+  transform: scale(1.1);
+}
+
+.whatsapp-header-button {
+    text-decoration: none;
+    font-size: 1.5em;
+    color: #25d366;
+    margin-left: 15px;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.whatsapp-header-button:hover {
+    color: #128c7e;
+    transform: scale(1.1);
+}
+
+/* Buscador Overlay/Modal */
+.search-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(5px);
+}
+
+.search-bar-container {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  display: flex;
+  width: 90%;
+  max-width: 600px;
+  position: relative;
+}
+
+.search-input-overlay {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1.1em;
+  margin-right: 10px;
+}
+
+.search-overlay-button {
+  padding: 12px 20px;
+  background-color: #d1b46a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-overlay-button:hover {
+  background-color: #b39b5b;
+}
+
+.close-search {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 1.8em;
+  cursor: pointer;
+  color: #333;
+}
+
+/* Media Queries para Responsividad */
+
+/* Ocultar menú de hamburguesa en desktop */
+.hamburger-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .main-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header-logo-link {
+    margin-right: 0;
+    width: 100%;
+    text-align: center;
+    order: 1;
+  }
+
+  .header-logo {
+    margin: 10px auto;
+  }
+
+  .hamburger-menu {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 2em;
+    color: #7a5c3e;
+    cursor: pointer;
+    order: 2;
+    margin-left: auto;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    order: 3;
+    display: none;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    padding: 20px 0;
+    border-radius: 0 0 10px 10px;
+  }
+
+  .nav-links.open {
+    display: flex;
+    animation: slideDown 0.3s ease-out;
+  }
+
+  @keyframes slideDown {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .nav-links li a {
+    padding: 10px 0;
+    font-size: 1.2em;
+  }
+
+  .dropdown .dropdown-content {
+    position: static;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+    margin-top: 0;
+    transform: none;
+    min-width: unset;
+  }
+
+  .dropdown-content li a {
+    padding: 8px 0;
+    background-color: #f0ead6;
+  }
+
+  .nav-icons {
+    order: 2;
+    margin-left: 20px;
+  }
+
+  .search-input-overlay {
+    width: calc(100% - 100px);
+  }
+}
+
+@media (max-width: 480px) {
+  .main-header {
+    padding: 10px 15px;
+  }
+  .header-logo {
+    height: 50px !important;
+  }
+  .main-slogan {
+    font-size: 1.8em;
+  }
+  .sub-slogan {
+    font-size: 0.9em;
+  }
+}

@@ -1,0 +1,341 @@
+/* Estilos para la sección Hero (primera impresión) */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 600px; /* Altura de la sección hero */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white; /* Texto blanco sobre la imagen */
+}
+
+.hero-image { /* Esto era para una sola imagen hero, ahora se usa el carrusel */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  filter: brightness(0.7);
+}
+
+/* Estilos para el carrusel dentro de la sección hero */
+.hero-section .carousel-root {
+  position: absolute; /* Permite que el carrusel sea el fondo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; /* Por debajo del texto de hero-overlay */
+}
+
+.hero-section .carousel-image {
+  width: 100%;
+  height: 600px; /* Asegúrate que la altura de la imagen del carrusel sea consistente */
+  object-fit: cover;
+  filter: brightness(0.7); /* Oscurece la imagen para que el texto resalte */
+}
+
+/* Ajustar las flechas del carrusel para que estén visibles */
+.hero-section .carousel .control-arrow,
+.hero-section .carousel.carousel-slider .control-arrow {
+  z-index: 3; /* Asegura que las flechas estén por encima de la imagen pero por debajo del texto */
+  color: white; /* Color de las flechas */
+  top: 50%; /* Centrar verticalmente */
+  transform: translateY(-50%);
+  opacity: 0.8; /* Ligeramente transparentes */
+}
+
+.hero-section .carousel .control-arrow:hover {
+  opacity: 1;
+}
+
+/* Ajustar la superposición del texto para el carrusel */
+.hero-overlay {
+  position: absolute; /* Cambiamos a absolute para que esté sobre el carrusel */
+  z-index: 2; /* Asegura que el texto esté sobre el carrusel */
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.3); /* Un poco de opacidad para el texto */
+  border-radius: 10px;
+  /* Ajustar para centrar en el carrusel */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%; /* Ancho del overlay */
+  max-width: 800px;
+}
+
+.main-slogan {
+  font-size: 3.5em;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  color: #fff;
+}
+
+.sub-slogan {
+  font-size: 1.5em;
+  margin-bottom: 30px;
+  color: #f0f0f0;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Sección Sobre Mí en la Home */
+.about-home-section {
+  padding: 40px 20px;
+  background-color: #fcf8f3; /* Un fondo suave */
+  text-align: center;
+  margin-top: 50px;
+}
+
+.about-home-content {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  text-align: left;
+}
+
+.about-home-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  flex-shrink: 0; /* Para que no se encoja en pantallas pequeñas */
+}
+
+.about-home-text h3 {
+  color: #7a5c3e;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.about-home-text p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.section-divider {
+  border: 0;
+  height: 1px;
+  background: #e0e0e0;
+  margin: 50px 20px; /* Más margen para el divisor */
+}
+
+/* Sección de productos destacados */
+.featured-products-section {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #fcf8f3;
+}
+
+.featured-products-section h3 {
+  font-size: 2em;
+  color: #7a5c3e;
+  margin-bottom: 40px;
+}
+
+/* Reutilizamos .product-grid de Products.css, solo que aquí lo definimos para esta sección */
+.featured-products-section .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: 20px auto;
+  background-color: #fdf6ec;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Sección Entendiendo la Celiaquía (Cards Redondas) */
+.celiac-info-section {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.celiac-info-section h3 {
+  font-size: 2em;
+  color: #7a5c3e;
+  margin-bottom: 40px;
+}
+
+.celiac-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.celiac-info-card {
+  background-color: #fdf6ec;
+  padding: 25px;
+  border-radius: 15px; /* Bordes más suaves */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-icon {
+  background-color: #d1b46a; /* Fondo del icono */
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8em;
+  margin: 0 auto 15px auto;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.celiac-info-card h4 {
+  color: #7a5c3e;
+  font-size: 1.2em;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.celiac-info-card p {
+  color: #666;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
+/* Sección "Nuestra Promesa" */
+.home-features {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #fcf8f3;
+}
+
+.home-features h3 {
+  font-size: 2em;
+  color: #7a5c3e;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.feature-item {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+}
+
+.feature-item h4 {
+  color: #7a5c3e; /* Cambiado a terracota */
+  font-size: 1.2em;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.feature-item p {
+  color: #666;
+  font-size: 0.9em;
+}
+
+/* Media queries para responsividad */
+@media (max-width: 992px) {
+  .main-slogan {
+    font-size: 2.8em;
+  }
+  .sub-slogan {
+    font-size: 1.2em;
+  }
+  .hero-section {
+    height: 500px;
+  }
+  .hero-section .carousel-image {
+    height: 500px;
+  }
+  .about-home-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-home-image {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-slogan {
+    font-size: 2.2em;
+  }
+  .sub-slogan {
+    font-size: 1em;
+  }
+  .hero-section {
+    height: 400px;
+  }
+  .hero-section .carousel-image {
+    height: 400px;
+  }
+  .action-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  .btn {
+    width: 80%;
+    max-width: 250px;
+  }
+  .featured-products-section .product-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+  }
+  .celiac-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-slogan {
+    font-size: 1.8em;
+  }
+  .sub-slogan {
+    font-size: 0.9em;
+  }
+  .main-header {
+    padding: 10px 15px;
+  }
+  .header-logo {
+    height: 50px !important;
+  }
+  .featured-products-section .product-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 15px;
+  }
+}
